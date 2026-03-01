@@ -1,0 +1,112 @@
+:root {
+  --main-color: #37517e;
+}
+
+.hero-section {
+  background-color: var(--main-color);
+}
+
+.navbar a {
+  color: white !important;
+}
+
+.dropdown-menu {
+  color: black !important;
+}
+
+.animate-image {
+  animation: move 1s linear alternate infinite;
+}
+
+@keyframes move {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(-10px);
+  }
+}
+.text-blue {
+  color: var(--main-color) !important;
+}
+.gray-line {
+  width: 150px;
+  height: 3px;
+  background: lightgray;
+  margin: auto;
+  position: relative;
+}
+.blue-line {
+  width: 40%;
+  height: 6px;
+  background-color: cyan;
+  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+.bg-blue {
+  background-color: var(--main-color) !important;
+}
+.work-card img {
+  transition: all 0.4s;
+}
+
+.work-card {
+  overflow: hidden;
+}
+.content {
+  z-index: 2;
+}
+.work-card:hover img {
+  transform: scale(1.1);
+}
+.work-card:hover .content {
+  transform: translateY(-20px);
+}
+
+.work-card .content {
+  transition: all 0.4s;
+}
+
+.image-container {
+  background: linear-gradient(
+      to right,
+      rgba(55, 26, 126, 0.7),
+      rgba(55, 26, 126, 0.7)
+    ),
+    url("https://bootstrapmade.com/content/demo/Arsha/assets/img/bg/bg-8.webp")
+      fixed;
+}
+.image-animation {
+  overflow: hidden;
+}
+
+.overlay {
+  bottom: -90px;
+  transition: all 0.3s;
+  background-color: rgba(255, 255, 255, 0.8);
+}
+.image-animation:hover .overlay {
+  bottom: 0px;
+}
+
+.social-icons i {
+  -webkit-border-before-width: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.5s;
+  cursor: pointer;
+}
+.social-icons i:hover {
+  background-color: var(--bs-info);
+  color: white;
+}
+
+.text-sm {
+  font-size: 0.8rem;
+}
